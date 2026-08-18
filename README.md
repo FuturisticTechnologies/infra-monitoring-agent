@@ -36,4 +36,9 @@ different). Enable CORS on the Spring Boot side for `http://localhost:3000`.
 - once done with npm install, run the command npm start.
 - open the browser and load the application on the port 3000 with the given http url
   http://localhost:3000
+  
+  
+## Make a call to the backend server
 
+- You must ensure the backend server i.e "spring-langchain4J-resourceTracker
+" is running first and connected before sending the request from this Client UI.
