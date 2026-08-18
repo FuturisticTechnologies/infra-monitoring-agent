@@ -34,3 +34,6 @@ different). Enable CORS on the Spring Boot side for `http://localhost:3000`.
 
 - once we checkout the code, run the npm install command in cmd. Run this command in the folder containing package.json file
 - once done with npm install, run the command npm start.
+- open the browser and load the application on the port 3000 with the given http url
+  http://localhost:3000
+
