@@ -28,3 +28,9 @@ different). Enable CORS on the Spring Boot side for `http://localhost:3000`.
 - Same blanket error handling as the original's `except Exception as e`,
   showing "Could not communicate to the spring boot server, something goes
   wrong"
+  
+  
+## To run the devops-agent client
+
+- once we checkout the code, run the npm install command in cmd. Run this command in the folder containing package.json file
+- once done with npm install, run the command npm start.
